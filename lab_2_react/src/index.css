@@ -1,1 +1,4 @@
 @import "tailwindcss";
+
+/* Варіант dark: працює, коли на батьківському елементі є клас "dark" */
+@custom-variant dark (&:where(.dark, .dark *));
