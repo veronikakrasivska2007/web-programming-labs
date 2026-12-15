@@ -300,3 +300,6 @@ textarea {
         margin-bottom: 16px;
     }
 }
+.top-bar {
+    border-bottom: 4px solid var(--accent-color);
+}
