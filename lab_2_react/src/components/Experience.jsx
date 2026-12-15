@@ -9,9 +9,9 @@ const duties = [
 function Experience() {
   return (
     <Section title="Досвід роботи">
-      <h3>Навчальна практика (Frontend основи)</h3>
-      <p>2024 – теперішній час</p>
-      <ul>
+      <h3 className="font-semibold">Навчальна практика (Frontend основи)</h3>
+      <p className="text-sm text-slate-500">2024 – теперішній час</p>
+      <ul className="mt-3 list-disc space-y-1 pl-5 text-slate-600">
         {duties.map((duty) => (
           <li key={duty}>{duty}</li>
         ))}

@@ -5,7 +5,7 @@ const interests = ['Веб-розробка', 'Кібербезпека', 'Са�
 function Interests() {
   return (
     <Section title="Інтереси">
-      <ol>
+      <ol className="list-decimal space-y-1 pl-5 text-slate-600">
         {interests.map((interest) => (
           <li key={interest}>{interest}</li>
         ))}

@@ -1,8 +1,8 @@
 // Спільна обгортка розділу: заголовок + довільний вміст (children)
 function Section({ title, children }) {
   return (
-    <section>
-      <h2>{title}</h2>
+    <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition hover:shadow-lg">
+      <h2 className="mb-4 border-b-2 border-indigo-500 pb-2 text-lg font-semibold tracking-wide uppercase">{title}</h2>
       {children}
     </section>
   )
